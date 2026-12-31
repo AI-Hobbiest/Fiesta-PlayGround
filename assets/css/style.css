@@ -42,3 +42,6 @@ label{font-size:15px;font-weight:700}
  .section>h1{font-size:clamp(36px,10vw,46px);line-height:1.1;margin-bottom:14px;overflow-wrap:anywhere}
  .season-map-image{width:100%;height:auto;object-fit:contain}
 }
+
+.sequence-unverified{border-style:dashed;background:#fff8e8;color:#77531d}
+body.dark .sequence-unverified{background:#3a2d20;color:#ffe2a9;border-color:#8a6836}
