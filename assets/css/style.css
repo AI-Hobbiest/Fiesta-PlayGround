@@ -75,5 +75,5 @@ body.dark .gv-stop{background:#211a30;color:#f5efff}body.dark .gv-stop-unplaced{
 }
 
 /* Live countdowns on each country card */
-.card-countdown{margin-top:12px;padding:9px 10px;border-radius:10px;background:#f1eafa;color:#54238f;font:700 12px 'DM Sans',sans-serif;letter-spacing:.1px;font-variant-numeric:tabular-nums;line-height:1.4}
+.card-countdown{margin-top:12px;padding:11px 10px;border-radius:10px;background:#f1eafa;color:#54238f;font:800 clamp(16px,2.4vw,20px) 'Space Grotesk',sans-serif;letter-spacing:.35px;font-variant-numeric:tabular-nums;line-height:1.25;text-align:center;white-space:nowrap}
 body.dark .card-countdown{background:#38284e;color:#eadbff}
