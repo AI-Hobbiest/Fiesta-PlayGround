@@ -77,3 +77,16 @@ body.dark .gv-stop{background:#211a30;color:#f5efff}body.dark .gv-stop-unplaced{
 /* Live countdowns on each country card */
 .card-countdown{margin-top:12px;padding:11px 10px;border-radius:10px;background:#f1eafa;color:#54238f;font:800 clamp(16px,2.4vw,20px) 'Space Grotesk',sans-serif;letter-spacing:.35px;font-variant-numeric:tabular-nums;line-height:1.25;text-align:center;white-space:nowrap}
 body.dark .card-countdown{background:#38284e;color:#eadbff}
+
+/* Festive rainbow countdown and confetti burst */
+.card-countdown,.hero #clock,#countryclock{position:relative;isolation:isolate;overflow:visible}
+.countdown-digit{display:inline-block;color:var(--digit-color);font:800 clamp(19px,3vw,26px) 'Space Grotesk',sans-serif;text-shadow:0 2px 0 #ffffffa8,0 3px 9px #00000016;letter-spacing:.5px}
+.countdown-colon{display:inline-block;margin:0 5px;color:#ff5c91;font:800 clamp(18px,2.7vw,24px) 'Space Grotesk',sans-serif}
+.hero #clock .countdown-digit{font-size:clamp(27px,4.2vw,36px);text-shadow:0 2px 0 #ffffff55,0 4px 14px #00000025}
+.countdown-arrived{display:inline-block;color:#fff;font:800 clamp(17px,2.8vw,24px) 'Space Grotesk',sans-serif;text-shadow:0 2px 10px #ff4f87,0 0 18px #ffd447;animation:arrival-pop .65s cubic-bezier(.2,1.5,.5,1) both}
+.card-countdown .countdown-arrived{color:#8b35c7}
+.confetti-burst{position:absolute;left:50%;top:50%;width:1px;height:1px;z-index:10;pointer-events:none}
+.confetti-burst i{position:absolute;left:0;top:0;width:8px;height:13px;border-radius:2px;background:var(--confetti-color);opacity:0;animation:confetti-pop 1.45s cubic-bezier(.12,.7,.25,1) var(--delay) forwards}
+@keyframes confetti-pop{0%{opacity:0;transform:translate(0,0) rotate(0) scale(.35)}12%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(1)}}
+@keyframes arrival-pop{0%{opacity:0;transform:scale(.55) rotate(-5deg)}70%{transform:scale(1.18) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@media(prefers-reduced-motion:reduce){.confetti-burst i,.countdown-arrived{animation:none!important}.confetti-burst{display:none}}
