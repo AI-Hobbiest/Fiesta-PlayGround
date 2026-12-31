@@ -5,3 +5,28 @@ body{transition:background .25s ease,color .25s ease}.hero,.card,.quick a,.botto
 body.dark{--ink:#f5efff;--muted:#bcb1cf;--paper:#15111f;--line:#3a3049;background:#15111f;color:var(--ink)}body.dark .top,body.dark .bottom{background:#1d172a}body.dark .card,body.dark .quick a{background:#211a30;border-color:#3a3049;color:#f5efff}body.dark .theme-toggle{background:#302541;color:#fff;border-color:#55466a}body.dark .brand-byline{color:#c8bdd8}body.dark .pill{background:#38284e;color:#e7d8ff}body.dark .alt{background:#392d4b;color:#f5efff}body.dark .balance{background:#302541;color:#f5efff}body.dark .notice{background:#3a2d20;border-color:#6c5230;color:#ffe2a9}body.dark .sequence-stop{background:#211a30;color:#f5efff;border-color:#3a3049}body.dark .bottom a{color:#c8bdd8}
 @media(max-width:700px){.header-actions{gap:8px}.header-actions .nav{display:none}.theme-toggle{padding:7px 9px}.brand{font-size:17px}.brand-byline{font-size:9px}.country-hero{padding:23px 18px}.country-hero h1{font-size:clamp(34px,10vw,48px);line-height:1.05}.country-hero p{font-size:15px;line-height:1.55}.sequence-list{grid-template-columns:1fr}.mapbox{height:58vh}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Readability pass: larger body copy, controls and persistent mobile navigation */
+body{font-size:16px;line-height:1.55}
+.nav{font-size:15px}
+.muted{font-size:15px;line-height:1.55}
+.card p,.card li,.notice{font-size:15px;line-height:1.6}
+label{font-size:15px;font-weight:700}
+.field{font:inherit;font-size:16px;min-height:46px}
+.btn{font-size:15px;min-height:44px}
+.bottom a{font-size:12px;line-height:1.3}
+.bottom span{font-size:23px;line-height:1.2;margin-bottom:3px}
+.map-frame-wrap{width:100%;overflow:hidden;border-radius:14px;background:#f4f0f8}
+@media(max-width:700px){
+  body{font-size:16px}
+  .shell{padding-left:14px;padding-right:14px}
+  .section{padding:24px 0}
+  h2{font-size:24px}
+  .muted,.card p,.card li,.notice{font-size:15px}
+  .bottom{padding:10px 3px calc(10px + env(safe-area-inset-bottom))}
+  .bottom a{font-size:12px;min-width:0;flex:1}
+  .bottom span{font-size:24px}
+  .field{font-size:16px;padding:13px}
+  .btn{font-size:15px;padding:13px 16px}
+  .map-frame-wrap iframe{height:68vh!important;min-height:520px!important}
+}
