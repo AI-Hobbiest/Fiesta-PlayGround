@@ -90,3 +90,6 @@ body.dark .card-countdown{background:#38284e;color:#eadbff}
 @keyframes confetti-pop{0%{opacity:0;transform:translate(0,0) rotate(0) scale(.35)}12%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(1)}}
 @keyframes arrival-pop{0%{opacity:0;transform:scale(.55) rotate(-5deg)}70%{transform:scale(1.18) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
 @media(prefers-reduced-motion:reduce){.confetti-burst i,.countdown-arrived{animation:none!important}.confetti-burst{display:none}}
+
+/* Complete pavilion directory */
+.gv-pavilion-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0}.gv-pavilion-row{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:12px;border:1px solid var(--border,rgba(255,255,255,.14));border-radius:12px;background:var(--card,rgba(255,255,255,.05));color:inherit;text-align:left;font:inherit;cursor:pointer}.gv-pavilion-row.active{outline:2px solid var(--accent,#e9b44c)}.gv-pavilion-row[hidden]{display:none}@media(max-width:420px){.gv-pavilion-list{grid-template-columns:1fr}}
