@@ -30,3 +30,15 @@ label{font-size:15px;font-weight:700}
   .btn{font-size:15px;padding:13px 16px}
   .map-frame-wrap iframe{height:68vh!important;min-height:520px!important}
 }
+
+/* Festival map mobile heading spacing and reliable static park map */
+.section>.eyebrow{display:block;position:static;line-height:1.45;margin:0 0 10px;letter-spacing:1.6px}
+.section>h1{position:static;margin:0 0 14px;line-height:1.08}
+.section>.eyebrow+h1{margin-top:0}
+.map-frame-wrap{width:100%;overflow:hidden;border-radius:14px;background:#f1edf6}
+.season-map-image{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;border-radius:14px}
+@media(max-width:700px){
+ .section>.eyebrow{font-size:11px;margin-bottom:9px;line-height:1.5}
+ .section>h1{font-size:clamp(36px,10vw,46px);line-height:1.1;margin-bottom:14px;overflow-wrap:anywhere}
+ .season-map-image{width:100%;height:auto;object-fit:contain}
+}
