@@ -50,3 +50,8 @@ body.dark .sequence-unverified{background:#3a2d20;color:#ffe2a9;border-color:#8a
 .section>.eyebrow{color:#5b269f!important;font-weight:800;text-shadow:none}
 body.dark .section>.eyebrow{color:#d9baff!important}
 .hero .eyebrow,.country-hero .eyebrow{color:var(--lime)!important}
+
+/* Mobile-first full-width park map */
+.map-image-link{display:block;width:100%;overflow:hidden;border-radius:14px;background:#17144b}
+.season-map-image{display:block;width:100%;max-width:100%;height:auto;object-fit:contain}
+@media(max-width:700px){.map-image-link{width:100%;margin:0}.season-map-image{width:100%;height:auto;min-height:0;max-height:none;object-fit:contain}}
