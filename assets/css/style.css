@@ -60,3 +60,16 @@ body.dark .section>.eyebrow{color:#d9baff!important}
 .gv-map-card{padding:14px}.gv-map-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.gv-map-heading h2{margin:2px 0}.gv-map-heading .btn{margin:0}.gv-map-canvas{position:relative;width:100%;overflow:hidden;border-radius:14px;background:#17144b;line-height:0}.gv-map-canvas>img{display:block;width:100%;height:auto}.gv-map-pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;border:2px solid #fff;border-radius:22px;padding:3px 8px 3px 3px;background:#6d35d4;color:#fff;box-shadow:0 2px 9px #0008;cursor:pointer;line-height:1.1;font:700 11px 'DM Sans';white-space:nowrap;z-index:2}.gv-map-pin b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#fff;color:#53239e;font-size:13px}.gv-map-pin.active{background:#ff5c91;transform:translate(-50%,-50%) scale(1.12);z-index:4}.gv-map-legend{display:flex;gap:14px;flex-wrap:wrap;margin:12px 2px 4px;font-size:12px;color:var(--muted)}.gv-legend-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#6d35d4;margin-right:5px}.gv-legend-dot.unplaced{background:#c28a2c}.gv-map-foot{font-size:12px!important}.gv-stop-list{display:grid;gap:8px}.gv-stop{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--line);border-radius:13px;background:var(--paper);cursor:pointer}.gv-stop-number{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--purple);color:#fff;font-weight:800}.gv-stop b{display:block}.gv-stop small{display:block;line-height:1.35;margin-top:3px}.gv-stop-status{margin-left:auto;flex:none;font-size:10px;font-weight:800;color:#5a2a9b}.gv-stop-unplaced{border-style:dashed;background:#fff8e8}.gv-stop-unplaced .gv-stop-number{background:#a87520}.gv-stop-unplaced .gv-stop-status{color:#8a5b12}.gv-selected{border-color:#c9b4eb}.gv-selected .btn{margin-top:0}
 body.dark .gv-stop{background:#211a30;color:#f5efff}body.dark .gv-stop-unplaced{background:#3a2d20}body.dark .gv-stop-status{color:#d9baff}
 @media(max-width:700px){.gv-map-card{padding:10px}.gv-map-pin{gap:3px;padding:2px 5px 2px 2px;font-size:9px}.gv-map-pin b{width:21px;height:21px;font-size:12px}.gv-map-heading{align-items:flex-start}.gv-map-heading .btn{font-size:12px;padding:9px}.gv-stop-status{font-size:9px}.gv-stop{padding:9px;gap:8px}}
+
+/* Branded mobile bottom navigation strip */
+@media(max-width:700px){
+  .bottom{
+    background:linear-gradient(110deg,#24133d 0%,#5d2aa6 58%,#7b36b0 100%)!important;
+    border-top:1px solid #8b64b7;
+    box-shadow:0 -5px 22px #21133a2b;
+  }
+  .bottom a{color:#f7f0ff!important;font-weight:700}
+  .bottom a:active{color:#d9f36a!important}
+  .bottom span{filter:drop-shadow(0 1px 2px #160b2b66)}
+  body.dark .bottom{background:linear-gradient(110deg,#1b102c 0%,#39205b 58%,#512777 100%)!important}
+}
